@@ -10,6 +10,7 @@
 
 ➡️`!s d ` will use the abbreviation to specify the status of the functionnality (space mandatory atm.)
 
+By default the status of a task is set to todo
 
 # Delete
 
@@ -40,7 +41,7 @@
 ➡️`!now` will be interpreted as the current datetime. Alternative: `!dlast_c` datetime of the last commit
 
 
-`!m_c -1 !last_c0`
+`!m_c -1 !last_c1`
 
 ➡️`!m_da` indicates that we want to modify the commit
 
@@ -49,7 +50,7 @@
 ➡️`!last_c1` indicates that we want replace it by the current commit (1 = previous commit before the current...)
 
 
-`!m_s -1 !last_c0`
+`!m_s -1 d`
 
 ➡️`!m_s` indicates that we want to modify the status
 
@@ -68,3 +69,11 @@
 
 
 # Issue / bug
+
+`!bug `
+
+➡️`!bug ` indicates that there is a bug in the code but we don't know where : every functionnality is conidered as bugged
+
+`!bug -3->-1`
+
+➡️ sets the status to bug of the last 3 functionnalities (last included)
