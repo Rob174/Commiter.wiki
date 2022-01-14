@@ -22,4 +22,49 @@
 
 # Modify
 
+`!m_de -1 new description`
+
+➡️`!m_de` indicates that we want to modify the description
+
+➡️`-1` indicates that we want to modify the last task
+
+➡️`new description` is the new description (no issue/status modif possible atm.)
+
+
+`!m_da -1 !now`
+
+➡️`!m_da` indicates that we want to modify the date
+
+➡️`-1` indicates that we want to modify the last task
+
+➡️`!now` will be interpreted as the current datetime. Alternative: `!dlast_c` datetime of the last commit
+
+
+`!m_c -1 !last_c0`
+
+➡️`!m_da` indicates that we want to modify the commit
+
+➡️`-1` indicates that we want to modify the last task
+
+➡️`!last_c1` indicates that we want replace it by the current commit (1 = previous commit before the current...)
+
+
+`!m_s -1 !last_c0`
+
+➡️`!m_s` indicates that we want to modify the status
+
+➡️`-1` indicates that we want to modify the last task
+
+➡️`d` indicates that the task is done
+
+
+`!m_i -1 #1 #4`
+
+➡️`!m_i` indicates that we want to modify the issues attached to the functionnality selected
+
+➡️`-1` indicates that we want to modify the last task
+
+➡️`#1 #4` indicates that the new issues referenced will be the issue 1 and 4
+
+
 # Issue / bug
